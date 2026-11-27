@@ -30,8 +30,16 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("/Nota-public-relations/fonts/IBMPlexSans-Light.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
 :root {
-  --vp-font-family-base: "IBM Plex Sans SC", "IBM Plex Sans", "Noto Sans CJK SC",
+  --vp-font-family-base: "IBM Plex Sans", "IBM Plex Sans SC", "Noto Sans CJK SC",
     "Source Han Sans SC", "Microsoft YaHei", sans-serif;
   --vp-font-family-mono: "IBM Plex Mono", "Noto Sans Mono CJK SC", "Cascadia Code",
     monospace;
@@ -126,6 +134,16 @@ body {
   letter-spacing: 0;
 }
 
+.VPNavBarTitle .title::before {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  background: #0f62fe;
+  content: "";
+  vertical-align: -3px;
+}
+
 .VPNavBarTitle .title:hover {
   color: #ffffff !important;
 }
@@ -205,7 +223,7 @@ body {
 .vp-doc h4 {
   color: var(--vp-c-text-1);
   font-family: var(--vp-font-family-base);
-  font-weight: 600;
+  font-weight: 300;
   letter-spacing: 0;
 }
 
@@ -225,6 +243,7 @@ body {
 .vp-doc h3 {
   margin-top: 32px;
   font-size: 20px;
+  font-weight: 400;
 }
 
 .vp-doc p,
@@ -296,7 +315,7 @@ body {
 .VPHero .text {
   color: var(--vp-c-text-1);
   font-family: var(--vp-font-family-base);
-  font-weight: 600;
+  font-weight: 300;
   letter-spacing: 0;
 }
 
