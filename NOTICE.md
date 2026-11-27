@@ -11,3 +11,11 @@
 ## Nota 软件
 
 本仓库只授权仓库中由作者创作的文字与排版。Nota 主程序、插件和主题仍分别适用各仓库自己的许可证。
+
+## IBM Plex
+
+This site bundles IBM Plex Sans SC and IBM Plex Mono under the SIL Open Font
+License 1.1. The font files and complete license texts are under `public/fonts/`.
+
+Copyright IBM Corp. IBM Plex is a trademark of IBM Corp. Nota is not affiliated
+with or endorsed by IBM.

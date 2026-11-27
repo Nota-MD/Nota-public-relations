@@ -1,98 +1,400 @@
+@font-face {
+  font-family: "IBM Plex Sans SC";
+  src: url("/Nota-public-relations/fonts/IBMPlexSansSC-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans SC";
+  src: url("/Nota-public-relations/fonts/IBMPlexSansSC-SemiBold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans SC";
+  src: url("/Nota-public-relations/fonts/IBMPlexSansSC-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/Nota-public-relations/fonts/IBMPlexMono-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
-  --vp-c-brand-1: #24658f;
-  --vp-c-brand-2: #2d78a8;
-  --vp-c-brand-3: #3a8abd;
-  --vp-c-brand-soft: rgb(36 101 143 / 12%);
-  --vp-c-bg: #fbfaf7;
-  --vp-c-bg-alt: #f4f1ea;
-  --vp-c-bg-soft: #f1eee7;
-  --vp-c-text-1: #252927;
-  --vp-c-text-2: #555c58;
-  --vp-font-family-base: "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC",
-    "Microsoft YaHei", sans-serif;
-  --vp-font-family-mono: "Noto Sans Mono CJK SC", "Source Han Mono SC",
-    "Cascadia Code", monospace;
-  --nota-reading-font: "Noto Serif CJK SC", "Source Han Serif SC",
-    "Songti SC", "STSong", serif;
+  --vp-font-family-base: "IBM Plex Sans SC", "IBM Plex Sans", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  --vp-font-family-mono: "IBM Plex Mono", "Noto Sans Mono CJK SC", "Cascadia Code",
+    monospace;
+  --vp-c-brand-1: #0f62fe;
+  --vp-c-brand-2: #0043ce;
+  --vp-c-brand-3: #002d9c;
+  --vp-c-brand-soft: #edf5ff;
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f4f4f4;
+  --vp-c-bg-elv: #f4f4f4;
+  --vp-c-bg-soft: #f4f4f4;
+  --vp-c-text-1: #161616;
+  --vp-c-text-2: #525252;
+  --vp-c-text-3: #6f6f6f;
+  --vp-c-divider: #e0e0e0;
+  --vp-c-gutter: #e0e0e0;
+  --vp-code-block-bg: #161616;
+  --vp-code-line-highlight-color: #262626;
+  --vp-button-brand-border-radius: 0;
+  --vp-button-alt-border-radius: 0;
+  --vp-button-brand-bg: #0f62fe;
+  --vp-button-brand-hover-bg: #0043ce;
+  --vp-button-alt-bg: #393939;
+  --vp-button-alt-hover-bg: #4c4c4c;
+  --vp-code-block-radius: 0;
+  --vp-custom-block-tip-border: #0f62fe;
+  --vp-custom-block-tip-bg: #edf5ff;
+  --vp-custom-block-warning-border: #f1c21b;
+  --vp-custom-block-warning-bg: #fcf4d6;
+  --vp-custom-block-danger-border: #da1e28;
+  --vp-custom-block-danger-bg: #fff1f1;
 }
 
 .dark {
-  --vp-c-brand-1: #7eb7df;
-  --vp-c-brand-2: #67a8d5;
-  --vp-c-brand-3: #5198c8;
-  --vp-c-brand-soft: rgb(126 183 223 / 14%);
-  --vp-c-bg: #181b1e;
-  --vp-c-bg-alt: #202428;
-  --vp-c-bg-soft: #252a2f;
-  --vp-c-text-1: #e6e8e7;
-  --vp-c-text-2: #aeb5b1;
+  --vp-c-brand-1: #78a9ff;
+  --vp-c-brand-2: #a6c8ff;
+  --vp-c-brand-3: #d0e2ff;
+  --vp-c-brand-soft: #262626;
+  --vp-c-bg: #161616;
+  --vp-c-bg-alt: #262626;
+  --vp-c-bg-elv: #262626;
+  --vp-c-bg-soft: #262626;
+  --vp-c-text-1: #f4f4f4;
+  --vp-c-text-2: #c6c6c6;
+  --vp-c-text-3: #a8a8a8;
+  --vp-c-divider: #393939;
+  --vp-c-gutter: #393939;
+  --vp-custom-block-tip-bg: #262626;
+  --vp-custom-block-warning-bg: #2d2a1a;
+  --vp-custom-block-danger-bg: #2d1a1c;
+}
+
+html {
+  font-size: 16px;
+  scroll-padding-top: 56px;
+}
+
+body {
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-bg-alt);
+  font-family: var(--vp-font-family-base);
+  letter-spacing: 0;
+}
+
+::selection {
+  background: #0f62fe;
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid #0f62fe;
+  outline-offset: 2px;
+}
+
+.VPNav {
+  border-bottom: 1px solid #393939 !important;
+  background: #161616 !important;
+}
+
+.VPNavBar {
+  background: #161616 !important;
+}
+
+.VPNavBar .container {
+  max-width: 1584px;
 }
 
 .VPNavBarTitle .title {
-  letter-spacing: 0.03em;
-  font-weight: 700;
-}
-
-.VPHero .name {
-  font-family: var(--nota-reading-font);
-  letter-spacing: -0.03em;
-}
-
-.VPHero .text {
-  font-family: var(--nota-reading-font);
+  color: #ffffff !important;
+  font-size: 14px;
   font-weight: 600;
+  letter-spacing: 0;
 }
 
-.VPFeature {
-  border-color: color-mix(in srgb, var(--vp-c-brand-1) 14%, var(--vp-c-divider)) !important;
-  background: color-mix(in srgb, var(--vp-c-bg-soft) 72%, transparent) !important;
+.VPNavBarTitle .title:hover {
+  color: #ffffff !important;
 }
 
-.VPFeature .title {
-  font-family: var(--nota-reading-font);
+.VPNavBarMenuLink {
+  color: #f4f4f4 !important;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink.active {
+  background: #2c2c2c;
+  color: #ffffff !important;
+  box-shadow: inset 0 -2px 0 #0f62fe;
+}
+
+.VPNavBarAppearance,
+.VPNavBarSocialLink,
+.VPNavBarHamburger {
+  color: #f4f4f4 !important;
+}
+
+.VPNavBarSearch .DocSearch-Button,
+.VPNavBarSearch button {
+  border: 1px solid #525252;
+  border-radius: 0;
+  background: #262626;
+  color: #f4f4f4;
+}
+
+.VPNavBarSearch .DocSearch-Button:hover {
+  border-color: #8d8d8d;
+  background: #393939;
+}
+
+.VPSidebar {
+  border-right: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-alt);
+}
+
+.VPSidebarItem .text {
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.VPSidebarItem .link {
+  border-left: 2px solid transparent;
+  padding-left: 12px !important;
+}
+
+.VPSidebarItem .link:hover .text,
+.VPSidebarItem.is-active > .item .text {
+  color: var(--vp-c-brand-1);
+}
+
+.VPSidebarItem.is-active > .item .link {
+  border-left-color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+}
+
+.VPDoc {
+  background: var(--vp-c-bg);
+}
+
+.vp-doc {
+  font-family: var(--vp-font-family-base);
+  font-size: 16px;
+  line-height: 1.6;
 }
 
 .vp-doc h1,
 .vp-doc h2,
+.vp-doc h3,
+.vp-doc h4 {
+  color: var(--vp-c-text-1);
+  font-family: var(--vp-font-family-base);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.vp-doc h1 {
+  font-size: 42px;
+  line-height: 1.18;
+}
+
+.vp-doc h2 {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top-color: var(--vp-c-divider);
+  font-size: 28px;
+  line-height: 1.28;
+}
+
 .vp-doc h3 {
-  font-family: var(--nota-reading-font);
-  letter-spacing: -0.015em;
+  margin-top: 32px;
+  font-size: 20px;
 }
 
 .vp-doc p,
 .vp-doc li {
-  font-family: var(--nota-reading-font);
-  font-size: 17px;
-  line-height: 1.9;
+  color: var(--vp-c-text-1);
+  font-family: var(--vp-font-family-base);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.vp-doc a {
+  color: var(--vp-c-brand-1);
+  font-weight: 400;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .vp-doc blockquote {
-  border-left-color: var(--vp-c-brand-1);
-  background: var(--vp-c-brand-soft);
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--vp-c-bg-alt);
+  color: var(--vp-c-text-2);
 }
 
-.vp-doc details {
-  margin: 20px 0;
-  padding: 16px 18px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 10px;
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.vp-doc th {
+  border-bottom: 1px solid var(--vp-c-text-3);
+  background: var(--vp-c-bg-alt);
+  color: var(--vp-c-text-1);
+  font-weight: 600;
+}
+
+.vp-doc td {
+  border-color: var(--vp-c-divider);
+}
+
+.vp-doc div[class*="language-"] {
+  border: 1px solid #393939;
+  border-radius: 0;
+  background: #161616;
+}
+
+.vp-doc code {
+  border-radius: 0;
+  font-family: var(--vp-font-family-mono);
+}
+
+.vp-doc details,
+.vp-doc figure,
+.vp-doc img {
+  border-radius: 0;
+}
+
+.VPHero {
+  border-bottom: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg-alt);
 }
 
-.vp-doc summary {
-  color: var(--vp-c-brand-1);
-  font-weight: 650;
-  cursor: pointer;
+.VPHero .container {
+  max-width: 1264px;
 }
 
-.vp-doc figure,
-.vp-doc img {
-  border-radius: 8px;
+.VPHero .name,
+.VPHero .text {
+  color: var(--vp-c-text-1);
+  font-family: var(--vp-font-family-base);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.VPHero .name {
+  color: var(--vp-c-brand-1);
+  font-family: var(--vp-font-family-mono);
+  font-size: 14px;
+}
+
+.VPHero .text {
+  max-width: 900px;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.05;
+}
+
+.VPHero .tagline {
+  max-width: 720px;
+  color: var(--vp-c-text-2);
+  font-size: 18px;
+}
+
+.VPButton {
+  border-radius: 0 !important;
+  font-weight: 400;
+  letter-spacing: 0.16px;
+}
+
+.VPButton.brand {
+  border-color: #0f62fe !important;
+  background: #0f62fe !important;
+}
+
+.VPButton.brand:hover {
+  border-color: #0043ce !important;
+  background: #0043ce !important;
+}
+
+.VPButton.alt {
+  border: 1px solid #8d8d8d !important;
+  background: #393939 !important;
+  color: #ffffff !important;
+}
+
+.VPButton.alt:hover {
+  background: #4c4c4c !important;
+}
+
+.VPFeatures {
+  max-width: 1264px;
+}
+
+.VPFeature {
+  border: 1px solid var(--vp-c-divider) !important;
+  border-top: 3px solid var(--vp-c-brand-1) !important;
+  border-radius: 0 !important;
+  background: var(--vp-c-bg) !important;
+  transition: background-color 110ms ease;
+}
+
+.VPFeature:hover {
+  background: var(--vp-c-bg-soft) !important;
+}
+
+.VPFeature .title {
+  color: var(--vp-c-text-1);
+  font-family: var(--vp-font-family-base);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.VPFeature .details {
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  line-height: 1.57;
+}
+
+.VPFooter {
+  border-top-color: #393939;
+  background: #161616;
+  color: #c6c6c6;
+}
+
+.VPFooter a {
+  color: #78a9ff;
 }
 
 @media (min-width: 960px) {
-  .vp-doc p,
-  .vp-doc li {
-    font-size: 18px;
+  .VPDoc .content-container {
+    max-width: 864px;
+  }
+}
+
+@media (max-width: 959px) {
+  .VPHero {
+    padding-top: 80px;
+  }
+
+  .VPNavBar {
+    border-bottom-color: #393939 !important;
   }
 }
