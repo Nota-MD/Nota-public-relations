@@ -16,6 +16,12 @@
 - [CDE 主题从哪里来](./Stories/02-cde-theme.md)
 - [在细节中藏彩蛋](./Stories/03-easter-eggs.md)
 - [《Nota 软件使用须知》从何而来](./Stories/04-usage-guidelines.md)
+- [下载代理](./Stories/05-download-proxy.md)
+
+## 软件哲学与主题
+
+- [Nota 想成为什么样的软件](./Philosophy/what-kind-of-software.md)
+- [IBM 文档主题](./Themes/ibm-document-theme.md)
 
 全文入口：[nota-md.github.io/Nota-public-relations](https://nota-md.github.io/Nota-public-relations/)
 

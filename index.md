@@ -26,6 +26,15 @@ features:
   - title: 一份认真写的须知
     details: 它没有法律效力，却记录了一个作者如何看待自由软件。
     link: /Stories/04-usage-guidelines
+  - title: 为下载留一条路
+    details: 为什么 Nota 把下载代理做成普通、透明、可撤掉的一层设置。
+    link: /Stories/05-download-proxy
+  - title: 我们想成为什么样的软件
+    details: 能力、创意、人性化与克制，共同定义 Nota 的边界。
+    link: /Philosophy/what-kind-of-software
+  - title: IBM 文档主题
+    details: 面向严肃技术文档与 To B 场景的 IBM Plex 视觉体系。
+    link: /Themes/ibm-document-theme
 ---
 
 ## 关于这里
