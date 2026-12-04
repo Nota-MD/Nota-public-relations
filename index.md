@@ -32,9 +32,6 @@ features:
   - title: 我们想成为什么样的软件
     details: 能力、创意、人性化与克制，共同定义 Nota 的边界。
     link: /Philosophy/what-kind-of-software
-  - title: IBM 文档主题
-    details: 面向严肃技术文档与 To B 场景的 IBM Plex 视觉体系。
-    link: /Themes/ibm-document-theme
 ---
 
 ## 关于这里

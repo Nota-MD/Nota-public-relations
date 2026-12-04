@@ -29,9 +29,8 @@ export default defineConfig({
     nav: [
       { text: "开发故事", link: "/Stories/" },
       { text: "软件哲学", link: "/Philosophy/what-kind-of-software" },
-      { text: "主题文章", link: "/Themes/ibm-document-theme" },
       { text: "Nota 主程序", link: "https://github.com/Nota-MD/Nota" },
-      { text: "主题仓库", link: "https://github.com/Nota-MD/Nota-themes" },
+      { text: "主题", link: "https://github.com/Nota-MD/Nota-themes" },
       { text: "插件", link: "https://github.com/Nota-MD/Nota-plugins" },
     ],
     sidebar: {
@@ -58,17 +57,6 @@ export default defineConfig({
             {
               text: "Nota 想成为什么样的软件",
               link: "/Philosophy/what-kind-of-software",
-            },
-          ],
-        },
-      ],
-      "/Themes/": [
-        {
-          text: "主题文章",
-          items: [
-            {
-              text: "IBM 文档主题",
-              link: "/Themes/ibm-document-theme",
             },
           ],
         },
