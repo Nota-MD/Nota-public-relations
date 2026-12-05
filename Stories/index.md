@@ -1,6 +1,6 @@
 ---
 title: 开发故事
-description: Nota 的开发故事、软件哲学与藏在细节里的选择。
+description: Nota 的开发故事与藏在细节里的选择。
 ---
 
 # 开发故事

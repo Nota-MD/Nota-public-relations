@@ -1,4 +1,4 @@
-<h1 align="center">Nota Stories</h1>
+<h1 align="center">Nota Public Relations</h1>
 
 <p align="center">软件背后，不只是代码。</p>
 
@@ -8,7 +8,9 @@
   <a href="https://github.com/Nota-MD/Nota-public-relations/actions/workflows/pages.yml"><img alt="Deploy GitHub Pages" src="https://github.com/Nota-MD/Nota-public-relations/actions/workflows/pages.yml/badge.svg"></a>
 </p>
 
-这里保存 Nota 的开发故事、软件哲学和人与代码之间的细节。内容以中文写作为主，面向愿意慢下来读点故事的开发者与用户。
+这里保存 Nota 的软件哲学、开发故事和人与代码之间的细节。内容以中文写作为主，面向愿意慢下来阅读的开发者与用户。
+
+首页包含一段 1080p60 的 Nota 演示视频，媒体文件位于 `public/media/`。
 
 ## 在线阅读
 
@@ -18,7 +20,12 @@
 - [《Nota 软件使用须知》从何而来](./Stories/04-usage-guidelines.md)
 - [下载代理](./Stories/05-download-proxy.md)
 
-## 软件哲学
+## 栏目
+
+- [软件哲学](./Philosophy/index.md)
+- [开发故事](./Stories/index.md)
+
+## 软件哲学文章
 
 - [Nota 想成为什么样的软件](./Philosophy/what-kind-of-software.md)
 

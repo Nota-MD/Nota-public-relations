@@ -4,8 +4,8 @@ const base = process.env.VITEPRESS_BASE ?? "/Nota-public-relations/";
 
 export default defineConfig({
   lang: "zh-CN",
-  title: "Nota Stories",
-  description: "Nota 的开发故事、软件哲学与藏在细节里的选择。",
+  title: "Nota Public Relations",
+  description: "Nota 的软件哲学、开发故事与藏在细节里的选择。",
   base,
   cleanUrls: true,
   srcExclude: ["README.md"],
@@ -16,19 +16,23 @@ export default defineConfig({
   head: [
     ["meta", { name: "theme-color", content: "#141414" }],
     ["meta", { property: "og:type", content: "website" }],
-    ["meta", { property: "og:title", content: "Nota Stories" }],
+    ["meta", { property: "og:title", content: "Nota Public Relations" }],
     [
       "meta",
       {
         property: "og:description",
-        content: "Nota 的开发故事、软件哲学与藏在细节里的选择。",
+        content: "Nota 的软件哲学、开发故事与藏在细节里的选择。",
       },
     ],
   ],
   themeConfig: {
     nav: [
+      { text: "软件哲学", link: "/Philosophy/" },
       { text: "开发故事", link: "/Stories/" },
-      { text: "软件哲学", link: "/Philosophy/what-kind-of-software" },
+      {
+        text: "主题转换器",
+        link: "https://nota-md.github.io/Nota-theme-converter/",
+      },
       { text: "Nota 主程序", link: "https://github.com/Nota-MD/Nota" },
       { text: "主题", link: "https://github.com/Nota-MD/Nota-themes" },
       { text: "插件", link: "https://github.com/Nota-MD/Nota-plugins" },
@@ -54,6 +58,7 @@ export default defineConfig({
         {
           text: "软件哲学",
           items: [
+            { text: "栏目首页", link: "/Philosophy/" },
             {
               text: "Nota 想成为什么样的软件",
               link: "/Philosophy/what-kind-of-software",
@@ -73,8 +78,8 @@ export default defineConfig({
       options: {
         translations: {
           button: {
-            buttonText: "搜索故事",
-            buttonAriaLabel: "搜索故事",
+            buttonText: "搜索公共关系",
+            buttonAriaLabel: "搜索公共关系",
           },
           modal: {
             noResultsText: "没有找到相关内容",
@@ -91,7 +96,7 @@ export default defineConfig({
     editLink: {
       pattern:
         "https://github.com/Nota-MD/Nota-public-relations/edit/main/:path",
-      text: "在 GitHub 上改进这篇故事",
+      text: "在 GitHub 上改进这篇内容",
     },
     footer: {
       message:
@@ -103,7 +108,7 @@ export default defineConfig({
       label: "本页目录",
     },
     darkModeSwitchLabel: "切换外观",
-    sidebarMenuLabel: "故事目录",
+    sidebarMenuLabel: "公共关系目录",
     returnToTopLabel: "返回顶部",
     docFooter: {
       prev: "上一篇",

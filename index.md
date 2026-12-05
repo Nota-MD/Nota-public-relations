@@ -2,18 +2,27 @@
 layout: home
 
 hero:
-  name: Nota Stories
+  name: Nota Public Relations
   text: 软件背后，不只是代码
-  tagline: 开发故事、软件哲学，以及那些藏在细节里的选择。
+  tagline: 软件哲学、开发故事，以及那些藏在细节里的选择。
   actions:
     - theme: brand
-      text: 开始阅读
+      text: 软件哲学
+      link: /Philosophy/
+    - theme: alt
+      text: 开发故事
       link: /Stories/
     - theme: alt
       text: 访问 Nota
       link: https://github.com/Nota-MD/Nota
 
 features:
+  - title: 软件哲学
+    details: Nota 的能力边界、设计原则、审美取向，以及“为什么不做某些功能”。
+    link: /Philosophy/
+  - title: 开发故事
+    details: 从起源到具体功能，记录代码、历史与用户反馈如何共同塑造 Nota。
+    link: /Stories/
   - title: 何以起源
     details: 一个普通用户为什么决定自己写一款 Markdown 编辑器。
     link: /Stories/01-origins
@@ -34,8 +43,14 @@ features:
     link: /Philosophy/what-kind-of-software
 ---
 
+## 看 Nota 如何写作
+
+一段 1080p60 的简短演示，展示从 Markdown 输入、本地文件、主题到扩展与 Distro Build 的核心方向。
+
+<PromoVideo />
+
 ## 关于这里
 
-这里不是发布会，也不是产品宣传册。它保存 Nota 开发过程中值得讲出来的故事，以及代码之外仍然影响软件手感的选择。
+这里不是发布会，也不是产品宣传册。它集中保存 Nota 的软件哲学、开发故事，以及代码之外仍然影响软件手感的选择。
 
-内容以中文写作为主。你可以从故事目录顺序阅读，也可以直接打开感兴趣的一篇。
+内容以中文写作为主。你可以先浏览“软件哲学”或“开发故事”，也可以直接打开感兴趣的一篇。
