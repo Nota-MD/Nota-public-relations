@@ -14,7 +14,7 @@ export default defineConfig({
     math: true,
   },
   head: [
-    ["meta", { name: "theme-color", content: "#f7f9fc" }],
+    ["meta", { name: "theme-color", content: "#141414" }],
     ["meta", { property: "og:type", content: "website" }],
     ["meta", { property: "og:title", content: "Nota Stories" }],
     [
