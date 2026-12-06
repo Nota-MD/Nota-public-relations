@@ -51,6 +51,10 @@ export default defineConfig({
               link: "/Stories/04-usage-guidelines",
             },
             { text: "05 · 下载代理", link: "/Stories/05-download-proxy" },
+            {
+              text: "06 · 代码里不该留下翻译腔",
+              link: "/Stories/06-code-without-translationese",
+            },
           ],
         },
       ],
