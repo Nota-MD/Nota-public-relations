@@ -3,8 +3,8 @@ layout: home
 
 hero:
   name: Nota Public Relations
-  text: 软件背后，不只是代码
-  tagline: 软件哲学、开发故事，以及那些藏在细节里的选择。
+  text: Nota 设计说明与实现记录
+  tagline: 产品约束、工程决策与功能历史。
   actions:
     - theme: brand
       text: 软件哲学
@@ -18,39 +18,39 @@ hero:
 
 features:
   - title: 软件哲学
-    details: Nota 的能力边界、设计原则、审美取向，以及“为什么不做某些功能”。
+    details: 记录 Nota 的能力边界、设计原则，以及功能进入或退出核心的判定依据。
     link: /Philosophy/
   - title: 开发故事
-    details: 从起源到具体功能，记录代码、历史与用户反馈如何共同塑造 Nota。
+    details: 记录具体功能、缺陷与技术路线如何受到代码、兼容性和用户反馈的影响。
     link: /Stories/
   - title: 何以起源
-    details: 一个普通用户为什么决定自己写一款 Markdown 编辑器。
+    details: Nota 的技术起点、对现有编辑器的观察，以及最初的需求约束。
     link: /Stories/01-origins
   - title: CDE 主题
-    details: 从 Sun 工作站上的经典桌面环境，到今天的复古主题。
+    details: CDE 的历史来源、源码分析与主题实现过程。
     link: /Stories/02-cde-theme
   - title: 细节里的彩蛋
-    details: 有些选择不写在功能表里，只在偶然之间被发现。
+    details: 隐藏入口、测试素材及其交互边界。
     link: /Stories/03-easter-eggs
   - title: 一份认真写的须知
-    details: 它没有法律效力，却记录了一个作者如何看待自由软件。
+    details: 软件许可、自由软件边界与一份无法律效力的通俗说明。
     link: /Stories/04-usage-guidelines
   - title: 为下载留一条路
-    details: 为什么 Nota 把下载代理做成普通、透明、可撤掉的一层设置。
+    details: 下载代理的语法、适用范围、失败边界与可撤销设计。
     link: /Stories/05-download-proxy
   - title: 我们想成为什么样的软件
-    details: 能力、创意、人性化与克制，共同定义 Nota 的边界。
+    details: 能力范围、评估标准、核心实现与明确不做的事项。
     link: /Philosophy/what-kind-of-software
 ---
 
-## 看 Nota 如何写作
+## Nota 输入与编辑演示
 
-一段 1080p60 的简短演示，展示从 Markdown 输入、本地文件、主题到扩展与 Distro Build 的核心方向。
+一段 1080p60 演示，覆盖 Markdown 输入、本地文件、主题、扩展与发行构建。
 
 <PromoVideo />
 
 ## 关于这里
 
-这里不是发布会，也不是产品宣传册。它集中保存 Nota 的软件哲学、开发故事，以及代码之外仍然影响软件手感的选择。
+这里保存 Nota 的产品约束、工程决策与实现记录。内容面向需要理解设计依据、兼容性限制或功能历史的技术读者。
 
-内容以中文写作为主。你可以先浏览“软件哲学”或“开发故事”，也可以直接打开感兴趣的一篇。
+内容以中文写作为主。入口包括软件哲学与开发故事。

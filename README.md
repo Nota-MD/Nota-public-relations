@@ -1,6 +1,6 @@
 <h1 align="center">Nota Public Relations</h1>
 
-<p align="center">软件背后，不只是代码。</p>
+<p align="center">Nota 设计说明与实现记录。</p>
 
 <p align="center">
   <a href="https://nota-md.github.io/Nota-public-relations/"><img alt="Online stories" src="https://img.shields.io/badge/read-online-2f6feb?style=flat-square"></a>
@@ -8,7 +8,7 @@
   <a href="https://github.com/Nota-MD/Nota-public-relations/actions/workflows/pages.yml"><img alt="Deploy GitHub Pages" src="https://github.com/Nota-MD/Nota-public-relations/actions/workflows/pages.yml/badge.svg"></a>
 </p>
 
-这里保存 Nota 的软件哲学、开发故事和人与代码之间的细节。内容以中文写作为主，面向愿意慢下来阅读的开发者与用户。
+这里保存 Nota 的产品约束、工程决策与功能历史。内容以中文写作为主，面向需要理解实现依据和兼容性边界的开发者与用户。
 
 首页包含一段 1080p60 的 Nota 演示视频，媒体文件位于 `public/media/`。
 
@@ -20,18 +20,18 @@
 - [《Nota 软件使用须知》从何而来](./Stories/04-usage-guidelines.md)
 - [下载代理](./Stories/05-download-proxy.md)
 
-## 栏目
+## 内容分类
 
 - [软件哲学](./Philosophy/index.md)
 - [开发故事](./Stories/index.md)
 
-## 软件哲学文章
+## 软件哲学
 
 - [Nota 想成为什么样的软件](./Philosophy/what-kind-of-software.md)
 
 全文入口：[nota-md.github.io/Nota-public-relations](https://nota-md.github.io/Nota-public-relations/)
 
-## Nota 生态
+## 相关仓库
 
 - [Nota 主程序](https://github.com/Nota-MD/Nota)
 - [Nota 插件](https://github.com/Nota-MD/Nota-plugins)
