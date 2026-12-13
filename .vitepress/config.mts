@@ -4,7 +4,7 @@ const base = process.env.VITEPRESS_BASE ?? "/Nota-public-relations/";
 
 export default defineConfig({
   lang: "zh-CN",
-  title: "Nota Public Relations",
+  title: "Nota / Public Relations",
   description: "Nota 的软件哲学、开发故事与藏在细节里的选择。",
   base,
   cleanUrls: true,

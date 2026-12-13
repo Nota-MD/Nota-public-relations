@@ -1,0 +1,145 @@
+:root {
+  --vp-font-family-base: "IBM Plex Mono", "IBM Plex Sans SC",
+    "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  --vp-font-family-mono: "IBM Plex Mono", "IBM Plex Sans SC", monospace;
+  --vp-layout-max-width: 1440px;
+  --vp-sidebar-width: 17.5rem;
+}
+
+html,
+body,
+button,
+input,
+.VPNav,
+.VPSidebar,
+.vp-doc {
+  font-family: var(--vp-font-family-base) !important;
+  letter-spacing: -0.012em;
+}
+
+.VPNav,
+.VPNavBar {
+  border-color: var(--vp-c-divider) !important;
+  background: color-mix(in srgb, var(--vp-c-bg) 92%, transparent) !important;
+}
+
+.VPNavBar {
+  height: 52px;
+}
+
+.VPNavBar .container {
+  max-width: 1120px;
+  padding-inline: 28px;
+}
+
+.VPNavBarTitle .title {
+  color: var(--vp-c-text-1) !important;
+  font-family: var(--vp-font-family-base) !important;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.VPNavBarTitle .title::before {
+  display: none;
+}
+
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .text,
+.VPSocialLink {
+  color: var(--vp-c-text-2) !important;
+  font-size: 14px;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink.active,
+.VPNavBarMenuGroup:hover .text {
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--vp-c-text-1) !important;
+}
+
+.VPNavBarSearch .DocSearch-Button,
+.VPNavBarSearch button {
+  border-color: var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-2);
+}
+
+.VPSidebar {
+  border-color: var(--vp-c-divider);
+  background: var(--vp-c-bg) !important;
+}
+
+.VPSidebarItem .text {
+  font-size: 13px;
+}
+
+.VPDoc {
+  background: var(--vp-c-bg);
+}
+
+.VPDoc .content-container {
+  max-width: 58rem !important;
+}
+
+.vp-doc {
+  color: var(--vp-c-text-1);
+  font-family: var(--vp-font-family-base) !important;
+  line-height: 1.78;
+}
+
+.vp-doc p,
+.vp-doc li,
+.vp-doc blockquote {
+  font-size: 15px;
+}
+
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3,
+.vp-doc h4 {
+  font-family: var(--vp-font-family-base) !important;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.vp-doc h1 {
+  margin-top: 0;
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1.04;
+}
+
+.vp-doc h2 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 28px;
+}
+
+.vp-doc h3 {
+  font-size: 21px;
+}
+
+.vp-doc a {
+  color: var(--vp-c-brand-1);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+.vp-doc strong {
+  font-weight: 600;
+}
+
+.vp-doc code {
+  font-family: var(--vp-font-family-mono) !important;
+}
+
+@media (min-width: 960px) {
+  .VPNavBar:not(.has-sidebar):not(.home.top) {
+    background: var(--vp-c-bg) !important;
+  }
+
+  .VPDoc {
+    padding: 62px 52px 100px !important;
+  }
+}

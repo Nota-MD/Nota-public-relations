@@ -6,10 +6,12 @@
   "scripts": {
     "docs:dev": "vitepress dev",
     "docs:build": "vitepress build",
-    "docs:preview": "vitepress preview"
+    "docs:preview": "vitepress preview",
+    "test:e2e": "node tools/e2e-site.mjs"
   },
   "devDependencies": {
     "markdown-it-mathjax3": "^4.3.2",
+    "puppeteer-core": "26.1.0",
     "vitepress": "^1.6.4"
   }
 }
